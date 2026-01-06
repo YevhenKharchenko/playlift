@@ -1,0 +1,149 @@
+.hero-about-bg-wrapper {
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  background-image: url(../img/hero/hero-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+
+  @include media(desktop) {
+    max-width: 1440px;
+    background-image: url(../img/hero/hero-bg-desk.jpg);
+  }
+}
+
+.hero-section {
+  @include media(desktop) {
+  }
+}
+
+.hero-bg-wrapper {
+  padding-top: 472px;
+  padding-bottom: 24px;
+
+  @include media(desktop) {
+    padding-top: 218px;
+    padding-bottom: 150px;
+  }
+}
+
+.hero-container {
+  @include media(desktop) {
+  }
+}
+
+.hero-title-wrapper {
+  max-width: 343px;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    max-width: 533px;
+    margin-bottom: 32px;
+  }
+}
+
+.hero-main-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 92px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(270deg, #3255e5 0%, #36def2 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  @include media(desktop) {
+    font-size: 132px;
+  }
+}
+
+.hero-subtitle {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: right;
+  background: linear-gradient(90deg, #8754ef 0%, #e962db 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  @include media(desktop) {
+    font-size: 56px;
+  }
+}
+
+.hero-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  color: #a4a3c3;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    max-width: 416px;
+    font-size: 20px;
+    margin-bottom: 32px;
+  }
+}
+
+.hero-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(90deg, #1dc9e0 0%, #8455f1 50%, #e862dc 100%);
+  border-radius: 16px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 343px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background 0.3s ease-in-out;
+
+  &:hover,
+  &:focus,
+  &:active {
+  }
+
+  @include media(desktop) {
+    max-width: 196px;
+    margin: 0;
+  }
+}
+
+.hero-btn-text-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.hero-btn-top-text {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #fff;
+  margin-bottom: 4px;
+
+  @include media(desktop) {
+  }
+}
+
+.hero-btn-bottom-text {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #fff;
+
+  @include media(desktop) {
+  }
+}
