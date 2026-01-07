@@ -1,0 +1,66 @@
+.experience-section {
+  padding-top: 64px;
+  padding-bottom: 64px;
+
+  @include media(desktop) {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
+
+.experience-container {
+  @include media(desktop) {
+    padding: 0 177px;
+  }
+}
+
+.experience-logo-img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+
+  @include media(desktop) {
+    margin-bottom: 64px;
+  }
+}
+
+.experience-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.26;
+  letter-spacing: -0.02em;
+  text-align: center;
+
+  @include media(desktop) {
+    font-size: 52px;
+  }
+}
+
+.experience-top-text {
+  color: #1f3133;
+
+  @include media(desktop) {
+  }
+}
+
+.experience-middle-text {
+  color: #4e777d;
+
+  @include media(desktop) {
+  }
+}
+
+.experience-bottom-text {
+  color: #bdc7c7;
+
+  @include media(desktop) {
+  }
+}
+
+.experience-bottom-text-span {
+  color: #4e777d;
+
+  @include media(desktop) {
+  }
+}

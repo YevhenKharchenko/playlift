@@ -1,14 +1,11 @@
 .contact-section {
-  border-bottom: 2px solid #a4a3c3;
-  border-top: 2px solid #a4a3c3;
-
   @include media(desktop) {
   }
 }
 
 .contact-bg-wrapper {
-  padding-top: 40px;
-  padding-bottom: 80px;
+  padding-top: 120px;
+  padding-bottom: 120px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -18,8 +15,6 @@
   background-size: cover;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 120px;
     max-width: 1440px;
     background-image: url(../img/contact/contact-bg-desk.jpg);
   }
@@ -31,37 +26,34 @@
 }
 
 .contact-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.26;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 16px;
+
   @include media(desktop) {
+    font-size: 52px;
   }
 }
 
 .contact-item-link {
-  font-family: 'Space Grotesk', sans-serif;
-  font-weight: 700;
-  font-size: 28px;
-  line-height: 1.2;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   text-align: center;
-  background: linear-gradient(90deg, #8754ef 0%, #e962db 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #fff;
   word-break: break-word;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-bottom: 56px;
 
   @include media(desktop) {
-    font-size: 56px;
-  }
-}
-
-.contact-img {
-  margin-left: auto;
-  margin-right: auto;
-
-  @include media(desktop) {
+    font-size: 42px;
   }
 }
